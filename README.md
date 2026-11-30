@@ -14,6 +14,7 @@ Link model memory and app, and upgrades.
 | [Setup Guide](docs/setup-guide.md) | Batteries, binding, the Link app, ESC calibration, directions, trim and end points, range test, and recipes for bashing, trail and crawling |
 | [Traxxas Link, Firmware and Mods](docs/firmware-and-mods.md) | The app, firmware versions, official add-ons, channel ideas for scale trucks and practical upgrades |
 | [Tips and Troubleshooting](docs/tips.md) | Practical tips and fixes for common problems |
+| [Owner's Manuals](manuals/README.md) | Traxxas's own manuals for the TRX-4 Defender and TRX-6 (PDF) |
 
 Most details come from Traxxas's own manuals, receiver instructions and support pages; each guide
 lists its sources. Recipe values (expo, drag brake and so on) are general RC practice: adjust to
