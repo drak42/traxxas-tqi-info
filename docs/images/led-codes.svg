@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="408" viewBox="0 0 760 408" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs><rect width="760" height="408" fill="#ffffff"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">TQi LED codes</text>
+<text x="20" y="71" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Transmitter</text>
+<rect x="20.0" y="84" width="220.0" height="16" rx="2" fill="#2ec27e"/>
+<text x="250" y="97" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Solid green</text>
+<text x="420" y="97" text-anchor="start" font-size="13" fill="#444">Normal driving</text>
+<rect x="20.0" y="108" width="55.0" height="16" rx="2" fill="#c01c28"/>
+<rect x="130.0" y="108" width="55.0" height="16" rx="2" fill="#c01c28"/>
+<text x="250" y="121" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Slow red 0.5 s</text>
+<text x="420" y="121" text-anchor="start" font-size="13" fill="#444">Binding</text>
+<rect x="20.0" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<rect x="47.5" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<rect x="75.0" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<rect x="102.5" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<rect x="130.0" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<rect x="157.5" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<rect x="185.0" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<rect x="212.5" y="132" width="11.0" height="16" rx="2" fill="#2ec27e"/>
+<text x="250" y="145" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Fast green</text>
+<text x="420" y="145" text-anchor="start" font-size="13" fill="#444">Throttle Trim Seek: turn the knob</text>
+<rect x="20.0" y="156" width="27.5" height="16" rx="2" fill="#c01c28"/>
+<rect x="75.0" y="156" width="27.5" height="16" rx="2" fill="#c01c28"/>
+<rect x="130.0" y="156" width="27.5" height="16" rx="2" fill="#c01c28"/>
+<rect x="185.0" y="156" width="27.5" height="16" rx="2" fill="#c01c28"/>
+<text x="250" y="169" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Medium red 0.25 s</text>
+<text x="420" y="169" text-anchor="start" font-size="13" fill="#444">Low battery: new AAs</text>
+<rect x="20.0" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="47.5" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="75.0" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="102.5" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="130.0" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="157.5" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="185.0" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="212.5" y="180" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<text x="250" y="193" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Fast red 0.125 s</text>
+<text x="420" y="193" text-anchor="start" font-size="13" fill="#444">Link failure / error</text>
+<text x="20" y="217" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Receiver</text>
+<rect x="20.0" y="230" width="220.0" height="16" rx="2" fill="#2ec27e"/>
+<text x="250" y="243" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Solid green</text>
+<text x="420" y="243" text-anchor="start" font-size="13" fill="#444">Normal driving</text>
+<rect x="20.0" y="254" width="55.0" height="16" rx="2" fill="#c01c28"/>
+<rect x="130.0" y="254" width="55.0" height="16" rx="2" fill="#c01c28"/>
+<text x="250" y="267" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Slow red</text>
+<text x="420" y="267" text-anchor="start" font-size="13" fill="#444">Binding</text>
+<rect x="20.0" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="47.5" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="75.0" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="102.5" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="130.0" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="157.5" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="185.0" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<rect x="212.5" y="278" width="13.8" height="16" rx="2" fill="#c01c28"/>
+<text x="250" y="291" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Fast red</text>
+<text x="420" y="291" text-anchor="start" font-size="13" fill="#444">Failsafe / low receiver voltage</text>
+<text x="20" y="315" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Link module</text>
+<rect x="20.0" y="328" width="55.0" height="16" rx="2" fill="#3584e4"/>
+<rect x="130.0" y="328" width="55.0" height="16" rx="2" fill="#3584e4"/>
+<text x="250" y="341" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Slow blue</text>
+<text x="420" y="341" text-anchor="start" font-size="13" fill="#444">Pairing mode</text>
+<rect x="20.0" y="352" width="220.0" height="16" rx="2" fill="#3584e4"/>
+<text x="250" y="365" text-anchor="start" font-size="13" fill="#222" font-weight="bold">Solid blue</text>
+<text x="420" y="365" text-anchor="start" font-size="13" fill="#444">Connected to the app</text>
+<text x="380" y="393" text-anchor="middle" font-size="12" fill="#444">Bars show 2 seconds of the pattern. Menu: the LED counts out green/red blinks for your position.</text>
+</svg>
